@@ -8,8 +8,7 @@
 > real-time, consent-governed view of that data with apps or lenders they trust.
 >
 > All content here uses **generic/sample data only**. No client names, company names, or
-> confidential/production information are included. Dates and timelines are placeholders —
-> update `[Timeline]` before publishing.
+> confidential/production information are included.
 >
 > 📍 **New here?** [`docs/README.md`](./docs/README.md) is a documentation map answering "what is
 > this, how does it work, who's involved, what does it depend on" — with a recommended reading
@@ -90,8 +89,6 @@ integrity.
 - Focused test design on **consent-boundary integrity** — the single highest-severity risk
   category for an Account Aggregator product
 - Logged, triaged, and tracked defects through their full lifecycle
-
-**Timeline:** `[Add Duration]`
 
 ---
 
